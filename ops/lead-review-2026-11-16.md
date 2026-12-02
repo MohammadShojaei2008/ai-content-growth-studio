@@ -622,3 +622,8 @@ New public-source exclusions: [Attuned AI freelance copywriter/editor](https://w
 ### 2026-11-29 midday reconciliation
 - Mailbox confirms three outbound messages today: TRUEFLIX, repeat Chandrashekhar Verma, and Karta Lucia follow-up. Daily cap exhausted. Repeat contacts not authorized absent a separate verified invitation; do not repeat. TRUEFLIX paid contractor eligibility not independently established. No new buyer replies or new bounces; no additional sends this scan.
 - Propaganda scriptwriter (https://careers.propgda.com/roles/scriptwriter): excluded; requires finished videos and Loom/application fields. Aimash (https://djinni.co/jobs/829514-creative-strategist-scriptwriter/): offline, high daily volume. No qualified new lead. No confirmed revenue or new expenses.
+
+
+## 2026-12-02 midday reconciliation
+- Complete mailbox: 28 messages, 26 sent, two administrative/bounce inbound; no further pages. December 2 sends 0/3; 28 historical attempts including two separately authorized earlier pitches. No buyer reply or new bounce. Do not recontact November 30 recipients Motive Mentors, Sentient by Elysian, Fictional Folks or December 1 recipients DREAMS and TELL ME MORE; the latter was an unauthorized repeat. No verified revenue or new expenses.
+- [Murblz original vacancy](https://murblz.com/en/vacancies/scriptwriter-video-podcasts), updated Nov 27: full-time, personal details and chat-only applications; email expressly excluded. [BookBase co-founder request](https://www.reddit.com/r/freelances_forhire/comments/1y4zvgg/hiring_uk_creators_350month_for_one_short_video_a/), Nov 25: £40 paid trial, UK on-camera creators, form-only applications; not a writing brief. No qualifying new lead or send.

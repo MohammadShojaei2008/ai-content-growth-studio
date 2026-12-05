@@ -627,3 +627,10 @@ New public-source exclusions: [Attuned AI freelance copywriter/editor](https://w
 ## 2026-12-02 midday reconciliation
 - Complete mailbox: 28 messages, 26 sent, two administrative/bounce inbound; no further pages. December 2 sends 0/3; 28 historical attempts including two separately authorized earlier pitches. No buyer reply or new bounce. Do not recontact November 30 recipients Motive Mentors, Sentient by Elysian, Fictional Folks or December 1 recipients DREAMS and TELL ME MORE; the latter was an unauthorized repeat. No verified revenue or new expenses.
 - [Murblz original vacancy](https://murblz.com/en/vacancies/scriptwriter-video-podcasts), updated Nov 27: full-time, personal details and chat-only applications; email expressly excluded. [BookBase co-founder request](https://www.reddit.com/r/freelances_forhire/comments/1y4zvgg/hiring_uk_creators_350month_for_one_short_video_a/), Nov 25: £40 paid trial, UK on-camera creators, form-only applications; not a writing brief. No qualifying new lead or send.
+
+
+### December 5 midday — Moon Mag final failure
+- The Moon Mag: December 4 submission now confirmed undelivered; do not retry. Prima Cheese already contacted December 4; do not reapply.
+- Reach Digital Portugal: https://reach-digital.breezy.hr/p/f81d612ea5c7-copywriter-portugal-remote — excluded: Portugal-based full-time contractor and screening form; publication date not established, checked December 5.
+- Buyer-posted animal YouTube scripts (December 4): https://www.upwork.com/freelance-jobs/apply/Long-term-script-writer-for-animal-youtube-videos_~022128856681018524306/ — excluded: platform-only application, no verified direct email.
+- No new authorized sends or buyer replies; 33 business sends historically, two confirmed failures, zero sent December 5 at midday.

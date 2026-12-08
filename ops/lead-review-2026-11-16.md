@@ -634,3 +634,10 @@ New public-source exclusions: [Attuned AI freelance copywriter/editor](https://w
 - Reach Digital Portugal: https://reach-digital.breezy.hr/p/f81d612ea5c7-copywriter-portugal-remote — excluded: Portugal-based full-time contractor and screening form; publication date not established, checked December 5.
 - Buyer-posted animal YouTube scripts (December 4): https://www.upwork.com/freelance-jobs/apply/Long-term-script-writer-for-animal-youtube-videos_~022128856681018524306/ — excluded: platform-only application, no verified direct email.
 - No new authorized sends or buyer replies; 33 business sends historically, two confirmed failures, zero sent December 5 at midday.
+
+
+## 2026-12-08 morning — screening
+- HirexLabs — Copywriter & Content Expert, verified live Dec 7: https://www.hirexlabs.com/jobs/copywriter-and-content-expert/ — excluded: restricted countries and CV/profile requirement.
+- Increditors — short-form scriptwriter, checked Dec 8: https://increditors.com/careers/ — excluded: explicitly prohibits email applications.
+- YouTube content strategist/scriptwriter, posted Dec 7: https://www.upwork.com/freelance-jobs/apply/YouTube-Content-Strategist-and-Scriptwriter_~022129860310227736382/ — excluded: platform-only, extensive weekly scope.
+No applications sent.

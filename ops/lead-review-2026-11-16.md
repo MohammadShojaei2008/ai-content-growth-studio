@@ -649,3 +649,10 @@ No applications sent.
 - Genuine buyer replies: none. Raenest support replied that onboarding users from Iran is unsupported, so its $13,000 bounty is not actionable and no further reply was sent. Three SES delivery failures are recorded historically: Pixl Media (Nov 22), The Moon Mag (Dec 5), and iPredictCrypto (Dec 7). The latter two must not be retried.
 - Fresh screening: Content Launch short-form scriptwriter roles remain ineligible because they require a US location and a Google Form; the current bounty board shows open crypto-paid issues, but payment requires a wallet/account and the accessible technical scopes are not within the studio’s verified beginner portfolio. No direct-email lead met every standing condition.
 - No application, follow-up, draft send, contract, revenue, or expense was created in this run. Prepared marketing assets remain unposted. Research volume target was not reached; search results were deduplicated and not counted as buyers.
+
+
+## 2026-12-13 evening — reconciliation
+- Complete mailbox: 41 messages, 35 sent, six inbound administrative/support/bounce messages; zero Dec 13 sends (0/3), no new buyer replies or failures. Three historical failures; no new applications, contracts, verified revenue or expenses.
+- [Fuel Made retention copywriter](https://jobs.fuelmade.com/jobs/retention-copywriter-contract/apply), checked Dec 13 (posting date not established): mandatory form/CV, application answers must not use AI, two years ecommerce experience.
+- [Dec 8 MMA documentary script brief](https://www.reddit.com/r/HireaWriter/comments/1yg2ui0/hiring_mma_scriptwriter_for_documentarystyle/): $90–120/script, explicit AI prohibition and form-only; crossposts counted once.
+- No newly qualified direct-email buyer. Research volume target not met. Daily bounty screening already recorded this morning.

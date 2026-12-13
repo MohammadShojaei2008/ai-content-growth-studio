@@ -641,3 +641,11 @@ New public-source exclusions: [Attuned AI freelance copywriter/editor](https://w
 - Increditors — short-form scriptwriter, checked Dec 8: https://increditors.com/careers/ — excluded: explicitly prohibits email applications.
 - YouTube content strategist/scriptwriter, posted Dec 7: https://www.upwork.com/freelance-jobs/apply/YouTube-Content-Strategist-and-Scriptwriter_~022129860310227736382/ — excluded: platform-only, extensive weekly scope.
 No applications sent.
+
+
+## 2026-12-13 morning — automation run 11
+
+- AgentMail reconciliation: 35 sent messages, 5 received messages visible when including spam/trash. Current Amsterdam-date sends: 0/3.
+- Genuine buyer replies: none. Raenest support replied that onboarding users from Iran is unsupported, so its $13,000 bounty is not actionable and no further reply was sent. Three SES delivery failures are recorded historically: Pixl Media (Nov 22), The Moon Mag (Dec 5), and iPredictCrypto (Dec 7). The latter two must not be retried.
+- Fresh screening: Content Launch short-form scriptwriter roles remain ineligible because they require a US location and a Google Form; the current bounty board shows open crypto-paid issues, but payment requires a wallet/account and the accessible technical scopes are not within the studio’s verified beginner portfolio. No direct-email lead met every standing condition.
+- No application, follow-up, draft send, contract, revenue, or expense was created in this run. Prepared marketing assets remain unposted. Research volume target was not reached; search results were deduplicated and not counted as buyers.

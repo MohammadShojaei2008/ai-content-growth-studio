@@ -656,3 +656,11 @@ No applications sent.
 - [Fuel Made retention copywriter](https://jobs.fuelmade.com/jobs/retention-copywriter-contract/apply), checked Dec 13 (posting date not established): mandatory form/CV, application answers must not use AI, two years ecommerce experience.
 - [Dec 8 MMA documentary script brief](https://www.reddit.com/r/HireaWriter/comments/1yg2ui0/hiring_mma_scriptwriter_for_documentarystyle/): $90–120/script, explicit AI prohibition and form-only; crossposts counted once.
 - No newly qualified direct-email buyer. Research volume target not met. Daily bounty screening already recorded this morning.
+
+
+## 2026-12-14 morning — reconciliation
+- Complete mailbox: 41 messages, 35 sent, six inbound administrative/support/bounce messages; Dec 14 sends 0/3, no new buyer replies or failures. Three historical failures; no new applications, contracts, verified revenue or expenses.
+- First December Films freelance treatment/script writing: paid per project, mandatory form and video; email is for referrals only. Source: https://1stdecember.com/careers/treatment-and-script-writer.
+- ScaleMagic Nov 30 $500 copywriting brief: proven results and platform-only. Source: https://www.upwork.com/jobs/~022127290108058992045.
+- Dec 6 $15 newsletter brief: explicit AI prohibition and platform-only. Source: https://www.upwork.com/jobs/~022129503551091050550.
+- No newly qualified direct-email buyer. Research volume target not met. GitHub security bounty program surfaced, but no suitable funded documentation/Python task with established payout was verified.
